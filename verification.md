@@ -1,5 +1,10 @@
 # 検証手順
 
+## 2026-12-20: TypeScript 7.1・Bun 1.5への移行
+
+- Bun 1.5.0とTypeScript 7.1.2でnative lint／format、型検査、48件のBun test、library build、依存監査を実行して成功した。
+- 実ブラウザーでのLTR／RTLページめくり、npm公開、Release作成は今回実施していない。
+
 ## 2026-11-10: README本文と配布情報の整備
 
 - 変更したMarkdown文書はプロジェクトのPrettier設定で整形し、対象ファイルの整形検査に合格した。

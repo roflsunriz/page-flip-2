@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- TypeScriptを7.1系、Bunを1.5.0へ更新し、ESLint／PrettierをBunネイティブlint／formatへ移行した。型認識できないテスト用DOMモックはtest scopeだけでnative type-aware ruleを適用しない。
+
 ### Fixed
 
 - READMEでfindings.mdへの案内に置き換わっていた本文を復元し、構成・開発・検証の説明をREADMEから直接読めるようにした。移動後のREADME更新は保持した。

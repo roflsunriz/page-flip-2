@@ -1,2 +1,13 @@
 [test]
 preload = ["./test/setup.ts"]
+
+[lint]
+typeAware = true
+ignorePatterns = ["dist/", "node_modules/"]
+
+[lint.rules]
+"@typescript-eslint/no-explicit-any" = "error"
+
+[[lint.overrides]]
+files = ["test/**"]
+rules = { "@typescript-eslint/no-unsafe-assignment" = "off", "@typescript-eslint/no-unsafe-argument" = "off", "@typescript-eslint/no-unsafe-call" = "off", "@typescript-eslint/no-unsafe-member-access" = "off", "@typescript-eslint/no-unsafe-return" = "off" }

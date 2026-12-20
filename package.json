@@ -30,13 +30,13 @@
     },
     "homepage": "https://github.com/roflsunriz/page-flip-2",
     "engines": {
-        "bun": ">=1.3.14"
+        "bun": ">=1.5.0"
     },
-    "packageManager": "bun@1.3.14",
+    "packageManager": "bun@1.5.0",
     "scripts": {
-        "lint": "eslint .",
-        "format": "prettier --write .",
-        "format:check": "prettier --check .",
+        "lint": "bun lint --no-script .",
+        "format": "bun fmt",
+        "format:check": "bun fmt --check",
         "type-check": "tsc --noEmit && tsc --project tsconfig.test.json",
         "build": "bun scripts/build.mjs",
         "demo": "bun scripts/demo.mjs",
@@ -57,16 +57,11 @@
         "bun"
     ],
     "devDependencies": {
-        "@eslint/js": "10.0.1",
-        "@types/bun": "1.4.5",
+        "@types/bun": "^1.5.0",
         "@zumer/snapdom": "3.8.3",
-        "eslint": "10.16.0",
         "global-jsdom": "31.0.0",
-        "globals": "17.13.0",
         "jsdom": "30.1.3",
-        "prettier": "3.9.10",
-        "typescript": "6.0.3",
-        "typescript-eslint": "8.74.0"
+        "typescript": "^7.1.0"
     },
     "overrides": {
         "minimatch": "11.0.3"
